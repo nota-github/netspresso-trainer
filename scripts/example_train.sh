@@ -1,4 +1,5 @@
 #!/bin/bash
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
 
 cd "$(dirname ${0})/.."
 

@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 import os
 from typing import List
 

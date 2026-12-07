@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+#
 # Copyright (C) 2024 Nota Inc. All Rights Reserved.
 #
 # Licensed under the Apache License, Version 2.0 (the "License");

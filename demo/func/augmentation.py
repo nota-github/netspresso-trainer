@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 import gradio as gr
 from netspresso_trainer.dataloaders import CREATE_TRANSFORM
 from omegaconf import OmegaConf

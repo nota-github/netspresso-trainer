@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 import time
 from functools import partial
 from pathlib import Path

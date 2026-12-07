@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 import os
 from pathlib import Path
 

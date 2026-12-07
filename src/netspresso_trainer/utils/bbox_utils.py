@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 import math
 from typing import Dict, List, Optional, Tuple, Union
 

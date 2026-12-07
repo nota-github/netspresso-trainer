@@ -143,3 +143,9 @@ tensorboard --logdir ./outputs --port 50001 --bind_all
 
 where `PORT` for tensorboard is 50001.  
 Note that the default directory of saving result will be `./outputs` directory.
+
+_____
+
+CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.  
+Unauthorized use, copying, or disclosure is prohibited.  
+Third-party components remain under their own licenses

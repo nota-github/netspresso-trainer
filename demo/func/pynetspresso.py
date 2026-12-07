@@ -1,3 +1,5 @@
+# CONFIDENTIAL AND PROPRIETARY © 2026 Nota Inc.
+
 from pathlib import Path
 from typing import Dict, List, Optional, Tuple, TypedDict, Union
 import shutil
